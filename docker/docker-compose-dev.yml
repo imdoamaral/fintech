@@ -1,0 +1,38 @@
+services:
+  pgsql-investments:
+    image: postgres:17.6
+    ports:
+      # Formato: "HOST_PORT:CONTAINER_PORT"
+      # 9877 = porta do host (máquina local) onde o serviço será acessível
+      # 5432 = porta interna do container onde o PostgreSQL está escutando
+      - "9877:5432"
+
+    environment:
+      - POSTGRES_PASSWORD=pgsql-investments-password
+      - POSTGRES_USER=pgsql-investments-master
+
+    networks:
+      - backend
+
+    volumes:
+      # HOST:CONTAINER
+      # Scripts de criação dos bancos de dados
+      - ./create-database-investments.sql:/docker-entrypoint-initdb.d/create-database-investments.sql
+
+      # Mapear a pasta de dados para o host (preservar os dados)
+      - ./pg_data:/var/lib/postgresql/data
+
+  pgadmin:
+    image: dpage/pgadmin4:9.8.0
+    ports:
+      - "8124:80"
+      - "8444:443"
+    environment:
+      - PGADMIN_DEFAULT_EMAIL=web@ufop.edu.br
+      - PGADMIN_DEFAULT_PASSWORD=123456
+    networks:
+      - backend
+
+networks:
+  frontend:
+  backend:
