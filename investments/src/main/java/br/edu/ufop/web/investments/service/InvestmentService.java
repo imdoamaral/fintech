@@ -113,7 +113,7 @@ public class InvestmentService {
         return InvestmentSummaryDTO.builder()
                 .totalInvested(totalInvested)
                 .totalByType(totalByType)
-                .asseCount(entityList.size())
+                .assetCount(entityList.size())
                 .build();
     }
 }

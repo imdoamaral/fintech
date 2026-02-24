@@ -15,5 +15,5 @@ import java.util.Map;
 public class InvestmentSummaryDTO {
     private Float totalInvested;
     private Map<EnumInvestmentType, Float> totalByType;
-    private int asseCount;
+    private int assetCount;
 }
