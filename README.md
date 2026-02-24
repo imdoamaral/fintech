@@ -5,7 +5,6 @@ API REST de gerenciamento de carteira de investimentos (Spring Boot + JPA + Post
 ## Rodar o banco (Docker)
 
 ```bash
-cd docker
 docker compose -f docker-compose-dev.yml up -d
 ```
 
@@ -14,12 +13,6 @@ docker compose -f docker-compose-dev.yml up -d
 No IntelliJ:
 - Abrir a pasta `investments` como projeto Maven
 - Rodar a classe `br.edu.ufop.web.investments.InvestmentsApplication`
-
-Por terminal:
-
-```bash
-mvn spring-boot:run
-```
 
 ## Testar endpoints
 
