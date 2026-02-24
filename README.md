@@ -2,22 +2,28 @@
 
 API REST de gerenciamento de carteira de investimentos (Spring Boot + JPA + PostgreSQL).
 
-## Rodar o banco (Docker)
+<br>
+
+### Rodar o banco (Docker)
 
 ```bash
 docker compose -f docker-compose-dev.yml up -d
 ```
+<br>
 
-## Rodar a aplicação
+### Rodar a aplicação
 
 - Abrir a pasta `investments`
 - Rodar a classe `br.edu.ufop.web.investments.InvestmentsApplication`
 
-## Testar endpoints
+<br>
+
+### Testar endpoints
 
 Use o arquivo `investments.rest`
 
----
+<br>
+
 ## Arquitetura do Projeto
 
 O projeto segue uma **arquitetura em camadas**, isolando responsabilidades e facilitando manutenção e testes.
@@ -47,8 +53,10 @@ O projeto segue uma **arquitetura em camadas**, isolando responsabilidades e fac
      ↓
    PostgreSQL
 ```
----
-## Fluxo de uma Requisição (Exemplo: Criar Investimento)
+
+<br>
+
+### Fluxo de uma Requisição (Exemplo: Criar Investimento)
 ```
 1. POST /investments { type, symbol, quantity, ... }
    ↓
@@ -62,8 +70,10 @@ O projeto segue uma **arquitetura em camadas**, isolando responsabilidades e fac
    ↓
 4. InvestmentDTO com status 200 OK
 ```
----
-## Princípios Aplicados
+
+<br>
+
+### Princípios Aplicados
 
 - Separação de responsabilidades - cada camada faz sua parte
 - Independência de framework - Domain não conhece Spring
