@@ -4,6 +4,7 @@ import br.edu.ufop.web.investments.enums.EnumInvestmentType;
 import jakarta.persistence.*;
 import lombok.*;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
@@ -30,6 +31,9 @@ public class InvestmentEntity {
 
     @Column(nullable = false)
     private Float purchasePrice;
+
+    @Column(nullable = false)
+    private LocalDate purchaseDate;
 
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
