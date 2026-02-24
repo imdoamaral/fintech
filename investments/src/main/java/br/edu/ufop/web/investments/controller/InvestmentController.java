@@ -20,9 +20,9 @@ import java.util.UUID;
 public class InvestmentController {
     private final InvestmentService investmentService;
 
-    @GetMapping
+    @GetMapping("/status")
     public ResponseEntity<String> getStatus() {
-        return ResponseEntity.ok("Investments service is running.");
+        return ResponseEntity.ok("Investments service is running");
     }
 
     @PostMapping
