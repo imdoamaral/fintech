@@ -6,7 +6,7 @@ import lombok.Setter;
 import org.springframework.stereotype.Component;
 
 @Component
-public class CreateInvestmentDomain {
+public class CreateInvestmentUseCase {
     @Setter
     private InvestmentDomain investmentDomain;
 
