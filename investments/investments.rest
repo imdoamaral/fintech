@@ -1,0 +1,41 @@
+###
+@urlServer = http://localhost:3001
+
+###
+GET {{urlServer}}/investments/status
+
+###
+POST {{urlServer}}/investments
+Content-Type: application/json
+
+{
+  "type": "FUNDO",
+  "symbol": "HGLG11",
+  "quantity": 100,
+  "purchasePrice": 157.45,
+  "purchaseDate": "2025-03-23"
+}
+
+###
+GET {{urlServer}}/investments
+
+###
+GET {{urlServer}}/investments?type=CRIPTO
+
+###
+PUT {{urlServer}}/investments/1d127073-3cc0-4df2-8b61-0a223037d0a6
+Content-Type: application/json
+
+{
+  "type": "FUNDO",
+  "symbol": "HGLG11",
+  "quantity": 1000,
+  "purchasePrice": 157.45,
+  "purchaseDate": "2025-03-23"
+}
+
+###
+DELETE {{urlServer}}/investments/1d127073-3cc0-4df2-8b61-0a223037d0a6
+
+###
+GET {{urlServer}}/investments/summary
